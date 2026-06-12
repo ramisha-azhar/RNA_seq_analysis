@@ -52,39 +52,7 @@ head(countData,10) #it is a numerical matrix
 ## ENSG00000001036        275        492        406        491        317
 ## ENSG00000001084        383        591        580        580        349
 ## ENSG00000001167        605        666        603        693        525
-##                 SRR1027596 SRR1027601 SRR1027599 SRR1027605 SRR1027604
-## ENSG00000000003       1209       1115        822       1104        660
-## ENSG00000000005          8          2          5          1          1
-## ENSG00000000419        241        231        220        388        218
-## ENSG00000000457        184        184        180        242        128
-## ENSG00000000460         80         80         60        105         52
-## ENSG00000000938          0          0          0          0          0
-## ENSG00000000971         33          3          4         16          1
-## ENSG00000001036        335        254        274        452        348
-## ENSG00000001084        442        340        375        529        500
-## ENSG00000001167        607        609        531        850        852
-##                 SRR1027595 SRR1027594 SRR1027593 SRR1027597 SRR1027603
-## ENSG00000000003       1076        754        763       1116        659
-## ENSG00000000005         20          3          2        106          2
-## ENSG00000000419        232        226        227        241        257
-## ENSG00000000457        166         96         83        141        132
-## ENSG00000000460         72         49         54         86         56
-## ENSG00000000938          0          2          1          0          0
-## ENSG00000000971         24          7          3         11          0
-## ENSG00000001036        327        547        451        403        346
-## ENSG00000001084        444        407        366        582        504
-## ENSG00000001167        588        905        855        598        913
-##                 SRR1027606
-## ENSG00000000003       1112
-## ENSG00000000005          2
-## ENSG00000000419        400
-## ENSG00000000457        255
-## ENSG00000000460         88
-## ENSG00000000938          0
-## ENSG00000000971         12
-## ENSG00000001036        513
-## ENSG00000001084        524
-## ENSG00000001167        809
+
 dim(countData)
 ## [1] 58735    16
 summary(countData)
@@ -95,27 +63,7 @@ summary(countData)
 ##  Mean   :  168.7   Mean   :  201.9   Mean   :   187.6   Mean   :  202.9  
 ##  3rd Qu.:   18.0   3rd Qu.:   22.0   3rd Qu.:    19.5   3rd Qu.:   23.0  
 ##  Max.   :76265.0   Max.   :92349.0   Max.   :169567.0   Max.   :92420.0  
-##    SRR1027600      SRR1027596      SRR1027601        SRR1027599     
-##  Min.   :    0   Min.   :    0   Min.   :    0.0   Min.   :    0.0  
-##  1st Qu.:    0   1st Qu.:    0   1st Qu.:    0.0   1st Qu.:    0.0  
-##  Median :    0   Median :    0   Median :    0.0   Median :    0.0  
-##  Mean   :  150   Mean   :  181   Mean   :  169.8   Mean   :  151.2  
-##  3rd Qu.:   16   3rd Qu.:   20   3rd Qu.:   17.0   3rd Qu.:   16.0  
-##  Max.   :60530   Max.   :88405   Max.   :77346.0   Max.   :60695.0  
-##    SRR1027605        SRR1027604         SRR1027595        SRR1027594      
-##  Min.   :    0.0   Min.   :     0.0   Min.   :    0.0   Min.   :     0.0  
-##  1st Qu.:    0.0   1st Qu.:     0.0   1st Qu.:    0.0   1st Qu.:     0.0  
-##  Median :    0.0   Median :     0.0   Median :    0.0   Median :     0.0  
-##  Mean   :  219.1   Mean   :   229.8   Mean   :  182.2   Mean   :   192.5  
-##  3rd Qu.:   23.0   3rd Qu.:    23.0   3rd Qu.:   20.0   3rd Qu.:    19.0  
-##  Max.   :64512.0   Max.   :135382.0   Max.   :89332.0   Max.   :140025.0  
-##    SRR1027593         SRR1027597         SRR1027603         SRR1027606     
-##  Min.   :     0.0   Min.   :     0.0   Min.   :     0.0   Min.   :    0.0  
-##  1st Qu.:     0.0   1st Qu.:     0.0   1st Qu.:     0.0   1st Qu.:    0.0  
-##  Median :     0.0   Median :     0.0   Median :     0.0   Median :    0.0  
-##  Mean   :   193.4   Mean   :   188.7   Mean   :   231.8   Mean   :  217.6  
-##  3rd Qu.:    18.0   3rd Qu.:    19.0   3rd Qu.:    23.0   3rd Qu.:   23.0  
-##  Max.   :140136.0   Max.   :172097.0   Max.   :135697.0   Max.   :64054.0
+
 ```
 
 ## A colData table:
@@ -147,57 +95,7 @@ colData
 ## SRR1027604                     motor neuron                            ALS
 ## SRR1027605                     motor neuron                            ALS
 ## SRR1027606                     motor neuron                            ALS
-##            Sample.Characteristic.organism.
-## SRR1027591                    Homo sapiens
-## SRR1027592                    Homo sapiens
-## SRR1027593                    Homo sapiens
-## SRR1027594                    Homo sapiens
-## SRR1027595                    Homo sapiens
-## SRR1027596                    Homo sapiens
-## SRR1027597                    Homo sapiens
-## SRR1027598                    Homo sapiens
-## SRR1027599                    Homo sapiens
-## SRR1027600                    Homo sapiens
-## SRR1027601                    Homo sapiens
-## SRR1027602                    Homo sapiens
-## SRR1027603                    Homo sapiens
-## SRR1027604                    Homo sapiens
-## SRR1027605                    Homo sapiens
-## SRR1027606                    Homo sapiens
-##            Sample.Characteristic.progenitor.cell.type. Factor.Value.disease.
-## SRR1027591               induced pluripotent stem cell                normal
-## SRR1027592               induced pluripotent stem cell                normal
-## SRR1027593               induced pluripotent stem cell                normal
-## SRR1027594               induced pluripotent stem cell                normal
-## SRR1027595               induced pluripotent stem cell                normal
-## SRR1027596               induced pluripotent stem cell                normal
-## SRR1027597               induced pluripotent stem cell                normal
-## SRR1027598               induced pluripotent stem cell                normal
-## SRR1027599               induced pluripotent stem cell                   ALS
-## SRR1027600               induced pluripotent stem cell                   ALS
-## SRR1027601               induced pluripotent stem cell                   ALS
-## SRR1027602               induced pluripotent stem cell                   ALS
-## SRR1027603               induced pluripotent stem cell                   ALS
-## SRR1027604               induced pluripotent stem cell                   ALS
-## SRR1027605               induced pluripotent stem cell                   ALS
-## SRR1027606               induced pluripotent stem cell                   ALS
-##            Analysed
-## SRR1027591      Yes
-## SRR1027592      Yes
-## SRR1027593      Yes
-## SRR1027594      Yes
-## SRR1027595      Yes
-## SRR1027596      Yes
-## SRR1027597      Yes
-## SRR1027598      Yes
-## SRR1027599      Yes
-## SRR1027600      Yes
-## SRR1027601      Yes
-## SRR1027602      Yes
-## SRR1027603      Yes
-## SRR1027604      Yes
-## SRR1027605      Yes
-## SRR1027606      Yes
+
 colnames(colData)
 ## [1] "Sample.Characteristic.cell.type."           
 ## [2] "Sample.Characteristic.disease."             
@@ -275,34 +173,7 @@ is_expressed <- assay(dds) >= 1
 head(is_expressed) #logical vector
 ```
 ```
-##                 SRR1027602 SRR1027592 SRR1027598 SRR1027591 SRR1027600
-## ENSG00000000003       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000005       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000419       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000457       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000460       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000938      FALSE      FALSE      FALSE      FALSE      FALSE
-##                 SRR1027596 SRR1027601 SRR1027599 SRR1027605 SRR1027604
-## ENSG00000000003       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000005       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000419       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000457       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000460       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000938      FALSE      FALSE      FALSE      FALSE      FALSE
-##                 SRR1027595 SRR1027594 SRR1027593 SRR1027597 SRR1027603
-## ENSG00000000003       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000005       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000419       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000457       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000460       TRUE       TRUE       TRUE       TRUE       TRUE
-## ENSG00000000938      FALSE       TRUE       TRUE      FALSE      FALSE
-##                 SRR1027606
-## ENSG00000000003       TRUE
-## ENSG00000000005       TRUE
-## ENSG00000000419       TRUE
-## ENSG00000000457       TRUE
-## ENSG00000000460       TRUE
-## ENSG00000000938      FALSE
+
 sampleCount<-apply(is_expressed,1,function(x) sum(x) )
 head(sampleCount,10)
 ## ENSG00000000003 ENSG00000000005 ENSG00000000419 ENSG00000000457 ENSG00000000460 
@@ -550,54 +421,6 @@ we useassay()to extract our rld object from dds which is log of our normalized c
 ```
 sampleDists <- dist(t(assay(rld)))
 sampleDists # Calculate distances between samples
-##            SRR1027602 SRR1027592 SRR1027598 SRR1027591 SRR1027600 SRR1027596
-## SRR1027592   61.73333                                                       
-## SRR1027598   91.89799   84.67398                                            
-## SRR1027591   61.76745   27.60546   84.76367                                 
-## SRR1027600   46.72881   62.88743   94.77368   62.99777                      
-## SRR1027596   56.92073   71.46845   83.16821   71.43202   55.48370           
-## SRR1027601   28.33582   61.77847   92.06042   61.79718   46.89798   56.89357
-## SRR1027599   46.57142   62.80072   94.81726   62.71245   28.75762   55.42064
-## SRR1027605   47.06897   67.61397   93.61219   67.75857   46.63264   57.41148
-## SRR1027604   81.57682   91.47860  114.81154   91.40393   80.90335   85.75781
-## SRR1027595   56.76214   71.16970   82.85766   71.10791   55.28436   27.84424
-## SRR1027594   87.73167   99.19695  117.07802   99.29571   93.87009   96.51548
-## SRR1027593   87.53123   99.27191  117.13823   99.21076   93.77802   96.44761
-## SRR1027597   91.55230   84.57789   28.45763   84.56347   94.66050   83.06521
-## SRR1027603   81.55297   91.29552  114.72211   91.30034   80.76218   85.60008
-## SRR1027606   47.13116   67.54769   93.56547   67.73480   46.67217   57.60802
-##            SRR1027601 SRR1027599 SRR1027605 SRR1027604 SRR1027595 SRR1027594
-## SRR1027592                                                                  
-## SRR1027598                                                                  
-## SRR1027591                                                                  
-## SRR1027600                                                                  
-## SRR1027596                                                                  
-## SRR1027601                                                                  
-## SRR1027599   46.56235                                                       
-## SRR1027605   46.91697   46.60942                                            
-## SRR1027604   81.57478   80.86706   82.59335                                 
-## SRR1027595   56.73077   55.28678   57.40060   85.63377                      
-## SRR1027594   87.82767   93.74380   87.21553   68.73593   96.57338           
-## SRR1027593   87.66951   93.57336   87.08501   68.43427   96.43501   30.03463
-## SRR1027597   91.83993   94.66865   93.34724  114.48042   82.68683  116.97809
-## SRR1027603   81.50189   80.72417   82.52343   28.08934   85.47890   68.92698
-## SRR1027606   46.96302   46.67026   26.02910   82.47418   57.53511   86.98132
-##            SRR1027593 SRR1027597 SRR1027603
-## SRR1027592                                 
-## SRR1027598                                 
-## SRR1027591                                 
-## SRR1027600                                 
-## SRR1027596                                 
-## SRR1027601                                 
-## SRR1027599                                 
-## SRR1027605                                 
-## SRR1027604                                 
-## SRR1027595                                 
-## SRR1027594                                 
-## SRR1027593                                 
-## SRR1027597  116.92219                      
-## SRR1027603   68.74422  114.39830           
-## SRR1027606   86.83102   93.39868   82.45092
 ```
 ```
 library("pheatmap")
